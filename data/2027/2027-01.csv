@@ -1,0 +1,2 @@
+time_utc,air_temp_2m_c,air_temp_9m_c,rh_pct,precip_mm,wind_speed_10m_ms,wind_gust_10m_ms,wind_dir_10m_deg,pressure_mb,solar_wm2,soil_temp_5cm_c,soil_temp_10cm_c,soil_temp_20cm_c,soil_temp_50cm_c,soil_vwc_5cm,soil_vwc_10cm,soil_vwc_20cm,soil_vwc_50cm
+2027-01-01T00:00Z,18.94,19.12,66.04,0,4.2813,5.6274,227,1014.5,0,15.98,15.02,14.09,15.24,0.164,0.251,0.282,0.407
